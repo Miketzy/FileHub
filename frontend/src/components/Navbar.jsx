@@ -6,6 +6,7 @@ export const NAV_ITEMS = [
   { to: '/converter', label: 'File converter' },
   { to: '/transfer', label: 'File transfer' },
   { to: '/photo-editor', label: '2×2 photo editor' },
+   { to: '/background-remover', label: 'Background Remover' },
 ]
 
 const linkClass = ({ isActive }) =>
